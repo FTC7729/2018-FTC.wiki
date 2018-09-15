@@ -1,0 +1,1 @@
+Welcome to the 2018 repository for FTC team 7729. For the time being, this is a branch-safe testing and mentoring repository. See [our official repository for this year](https://github.com/FTC7729/2018-FTC-RoRu) for our official competition code.
